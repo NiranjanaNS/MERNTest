@@ -1,0 +1,177 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+#input {
+  flex: 1;
+
+  padding: 15px;
+
+  border: none;
+  background: #f2f3f7;
+
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+#input:focus {
+  outline: 2px solid #667eea;
+}
+
+#btn {
+  padding: 15px 25px;
+
+  background: #667eea;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+#btn:hover {
+  background: #4f63d3;
+  transform: translateY(-2px);
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+
+  margin: 25px 0;
+}
+
+.card {
+  flex: 1;
+
+  text-align: center;
+
+  background: #f7f8fc;
+
+  padding: 20px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.card span {
+  font-size: 28px;
+  font-weight: bold;
+  color: #667eea;
+}
+
+#taskList {
+  list-style: none;
+}
+
+#taskList li {
+  background: #f8f9ff;
+
+  margin-bottom: 12px;
+
+  padding: 15px;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  animation: slide 0.3s ease;
+}
+
+#taskList input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+
+  cursor: pointer;
+}
+
+#taskList span {
+  flex: 1;
+
+  color: #333;
+}
+
+#taskList button {
+  background: #ff5252;
+
+  color: white;
+
+  border: none;
+
+  padding: 8px 15px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+#taskList button:hover {
+  background: #e63946;
+}
+
+@keyframes slide {
+  from {
+    opacity: 0;
+
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
